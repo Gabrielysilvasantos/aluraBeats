@@ -1,89 +1,88 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>AluraFlix - Músicas</title>
-
-    <link rel="stylesheet" href="styles.css">     
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+        /* Pequenos ajustes para o iframe do Spotify */
+        .musica iframe {
+            width: 100%;
+            height: 80px;
+            border: none;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+        .musica {
+            margin-bottom: 30px;
+        }
+    </style>
 </head>
 <body>
     <header>
-        <h1>AluraFlix</h1>
+        <h1>AluraBeats</h1>
         <p>Explore suas músicas favoritas e descubra novos hits!</p>
     </header>
 
     <section class="musicas">
-        <!-- Música 1: Damiano David - The First Time -->
+        <!-- Música 1: Franz Ferdinand -->
         <article class="musica">
-            <h2>The First Time - Damiano David</h2>
-            <audio controls>
-                <source src="https://www.example.com/audio/the-first-time.mp3" type="audio/mp3">
-                Seu navegador não suporta o elemento de áudio.
-            </audio>
-            <p><strong>Letra:</strong> Oh, the first time that I saw you... (continua a letra)</p>
+            <h2>Take Me Out - Franz Ferdinand</h2>
+            <iframe 
+                src="https://open.spotify.com/embed/track/2Fxmhks0bxGSBdJ92vM42m" 
+                allow="encrypted-media" 
+                allowfullscreen>
+            </iframe>
+            <p><strong>Letra:</strong> <a href="https://www.letras.mus.br/franz-ferdinand/take-me-out/" target="_blank" rel="noopener noreferrer" style="color: white; text-decoration: underline;">Clique aqui para ver a letra</a></p>
         </article>
+        
 
         <!-- Música 2: Imagine Dragons - Believer -->
         <article class="musica">
             <h2>Believer - Imagine Dragons</h2>
-            <audio controls>
-                <source src="https://www.example.com/audio/believer.mp3" type="audio/mp3">
-                Seu navegador não suporta o elemento de áudio.
-            </audio>
-            <p><strong>Letra:</strong> First things first, I'ma say all the words inside my head...</p>
+            <iframe src="https://open.spotify.com/embed/track/0pqnGHJpmpxLKifKRmU6WP" allow="encrypted-media" allowfullscreen></iframe>
+            <p><strong>Letra:</strong> <a href="https://www.letras.mus.br/imagine-dragons/believer/" target="_blank" rel="noopener noreferrer" style="color: white; text-decoration: underline;">Clique aqui para ver a letra</a></p>
         </article>
 
         <!-- Música 3: The Weeknd - Blinding Lights -->
         <article class="musica">
             <h2>Blinding Lights - The Weeknd</h2>
-            <audio controls>
-                <source src="https://www.example.com/audio/blinding-lights.mp3" type="audio/mp3">
-                Seu navegador não suporta o elemento de áudio.
-            </audio>
-            <p><strong>Letra:</strong> I've been tryna call... (continua a letra)</p>
+            <iframe src="https://open.spotify.com/embed/track/0VjIjW4GlUZAMYd2vXMi3b" allow="encrypted-media" allowfullscreen></iframe>
+            <p><strong>Letra:</strong> <a href="https://www.letras.mus.br/the-weeknd/blinding-lights/" target="_blank" rel="noopener noreferrer" style="color: white; text-decoration: underline;">Clique aqui para ver a letra</a></p>
         </article>
 
         <!-- Música 4: Post Malone - Circles -->
         <article class="musica">
             <h2>Circles - Post Malone</h2>
-            <audio controls>
-                <source src="https://www.example.com/audio/circles.mp3" type="audio/mp3">
-                Seu navegador não suporta o elemento de áudio.
-            </audio>
-            <p><strong>Letra:</strong> Seasons change and our love went cold...</p>
+            <iframe src="https://open.spotify.com/embed/track/21jGcNKet2qwijlDFuPiPb" allow="encrypted-media" allowfullscreen></iframe>
+            <p><strong>Letra:</strong> <a href="https://www.letras.mus.br/sheryl-crow/circles/" target="_blank" rel="noopener noreferrer" style="color: white; text-decoration: underline;">Clique aqui para ver a letra</a></p>
         </article>
 
         <!-- Música 5: Dua Lipa - Don't Start Now -->
         <article class="musica">
             <h2>Don't Start Now - Dua Lipa</h2>
-            <audio controls>
-                <source src="https://www.example.com/audio/dont-start-now.mp3" type="audio/mp3">
-                Seu navegador não suporta o elemento de áudio.
-            </audio>
-            <p><strong>Letra:</strong> If you don't wanna see me dancing with somebody...</p>
+            <iframe src="https://open.spotify.com/embed/track/6WrI0LAC5M1Rw2MnX2ZvEg" allow="encrypted-media" allowfullscreen></iframe>
+            p><strong>Letra:</strong> <a href="https://www.letras.mus.br/dua-lipa/dont-start-now/" target="_blank" rel="noopener noreferrer" style="color: white; text-decoration: underline;">Clique aqui para ver a letra</a></p>
         </article>
 
         <!-- Música 6: Lorde - Royals -->
         <article class="musica">
             <h2>Royals - Lorde</h2>
-            <audio controls>
-                <source src="https://www.example.com/audio/royals.mp3" type="audio/mp3">
-                Seu navegador não suporta o elemento de áudio.
-            </audio>
-            <p><strong>Letra:</strong> And we'll never be royals... (continua a letra)</p>
+            <iframe src="https://open.spotify.com/embed/track/1p80LdxRV74UKvL8gnD7ky" allow="encrypted-media" allowfullscreen></iframe>
+            <p><strong>Letra:</strong> <a href="https://www.letras.mus.br/lorde/royals/" target="_blank" rel="noopener noreferrer" style="color: white; text-decoration: underline;">Clique aqui para ver a letra</a></p>
         </article>
     </section>
 
     <footer>
-        <p>&copy; 2025 AluraFlix - Todos os direitos reservados</p>
+        <p>&copy; 2025 AluraBeats - Todos os direitos reservados</p>
     </footer>
 
     <script>
-        // script.js
         document.addEventListener('DOMContentLoaded', function() {
-            console.log('Página AluraFlix carregada com sucesso!');
+            console.log('Página AluraBeats carregada com sucesso!');
         });
     </script>
 </body>
 </html>
+
